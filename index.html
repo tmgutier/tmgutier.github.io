@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Computer Science ePortfolio</title>
+    <title>Computer Science ePortfolio | Tasha Gutierrez</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -22,21 +23,31 @@
         }
 
         main {
-            max-width: 850px;
+            max-width: 1000px;
             margin: 35px auto;
             padding: 0 20px;
         }
 
         section {
             background-color: white;
-            padding: 25px;
-            margin-bottom: 20px;
+            padding: 30px;
+            margin-bottom: 25px;
             border-radius: 8px;
             border: 1px solid #e0e5eb;
         }
 
         h2 {
             color: #17365d;
+        }
+
+        h3 {
+            color: #17365d;
+            margin-top: 30px;
+        }
+
+        h4 {
+            color: #253247;
+            margin-bottom: 10px;
         }
 
         header h2 {
@@ -47,14 +58,146 @@
             color: #145a9c;
         }
 
+        a:hover {
+            color: #17365d;
+        }
+
+        nav {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e0e5eb;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px 12px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            color: #596579;
+            font-style: italic;
+        }
+
+        .project-links {
+            background-color: #f4f6f8;
+            border-left: 4px solid #17365d;
+            padding: 15px 20px;
+            margin: 25px 0;
+        }
+
+        .project-links a {
+            display: inline-block;
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        .project-metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .metric {
+            background-color: #f4f6f8;
+            border: 1px solid #e0e5eb;
+            border-radius: 6px;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .metric strong {
+            display: block;
+            font-size: 1.7rem;
+            color: #17365d;
+        }
+
+        .metric span {
+            font-size: 0.9rem;
+        }
+
+        figure {
+            margin: 25px 0;
+            padding: 15px;
+            background-color: #fafbfc;
+            border: 1px solid #e0e5eb;
+            border-radius: 6px;
+        }
+
+        figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+
+        figcaption {
+            margin-top: 12px;
+            font-size: 0.95rem;
+            color: #596579;
+        }
+
+        .status {
+            font-size: 0.95rem;
+            color: #596579;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 15px 0;
+        }
+
+        .skills span {
+            background-color: #eaf0f6;
+            color: #17365d;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
         footer {
             text-align: center;
             padding: 20px;
             color: #596579;
         }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 20px auto;
+                padding: 0 12px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            figure {
+                padding: 8px;
+            }
+
+            header {
+                padding: 30px 15px;
+            }
+        }
     </style>
 </head>
+
 <body>
+
     <header>
         <h1>Tasha Gutierrez</h1>
         <h2>Computer Science ePortfolio</h2>
@@ -62,9 +205,22 @@
         <p>B.S. Computer Science | Data Analysis Concentration</p>
     </header>
 
+    <nav aria-label="Portfolio navigation">
+        <a href="#about">About</a>
+        <a href="#capstone">Capstone Project</a>
+        <a href="#code-review">Code Review</a>
+        <a href="#software-design">Software Design</a>
+        <a href="#algorithms">Algorithms</a>
+        <a href="#databases">Databases</a>
+    </nav>
+
     <main>
-        <section>
+
+        <!-- About This Portfolio -->
+
+        <section id="about">
             <h2>About This Portfolio</h2>
+
             <p>
                 This ePortfolio documents the skills I have developed
                 throughout my Computer Science program at SNHU.
@@ -75,9 +231,13 @@
             </p>
         </section>
 
-        <section>
+        <!-- Capstone Project Overview -->
+
+        <section id="capstone">
             <h2>CS 499 Capstone Project</h2>
+
             <h3>Animal Shelter Analytics and Rescue Candidate Evaluation</h3>
+
             <p>
                 For my capstone, I selected an Animal Shelter application
                 originally developed in CS 340. I am enhancing this project
@@ -87,6 +247,7 @@
                 animal outcomes and support preliminary rescue
                 candidate evaluation.
             </p>
+
             <p>
                 The enhancements build on the original application
                 by improving data processing, adding interactive
@@ -96,8 +257,11 @@
             </p>
         </section>
 
-        <section>
+        <!-- Code Review -->
+
+        <section id="code-review">
             <h2>Code Review</h2>
+
             <p>
                 Before beginning my capstone enhancements, I conducted
                 a code review of my original CS 340 Animal Shelter
@@ -105,6 +269,7 @@
                 application functionality, database operations, and
                 opportunities for improvement.
             </p>
+
             <p>
                 I identified areas where the application could be
                 expanded to provide more useful information about
@@ -113,6 +278,7 @@
                 my planned enhancements in software engineering,
                 algorithms and data structures, and databases.
             </p>
+
             <p>
                 <a href="https://youtu.be/-FoymBACVik"
                    target="_blank"
@@ -122,33 +288,673 @@
             </p>
         </section>
 
-        <section>
-            <h2>Portfolio Enhancements</h2>
+        <!-- Enhancement One: Software Design and Engineering -->
 
-            <h3>Software Engineering and Design</h3>
-            <p><strong>Status:</strong> Completed and Submitted</p>
-            <p>
-                Enhanced the original application with shelter outcome
-                analysis, interactive filters, and data visualizations
-                to make the historical shelter records easier to explore.
+        <section id="software-design">
+
+            <h2>Software Design and Engineering</h2>
+
+            <h3>Animal Shelter Analytics and Rescue Candidate Evaluation</h3>
+
+            <p class="subtitle">
+                Enhancement One | CS-499 Computer Science Capstone
             </p>
 
-            <h3>Algorithms and Data Structures</h3>
-            <p><strong>Status:</strong> Planned</p>
+            <div class="project-metrics">
+
+                <div class="metric">
+                    <strong>10,000</strong>
+                    <span>Historical Shelter Records</span>
+                </div>
+
+                <div class="metric">
+                    <strong>3</strong>
+                    <span>Interactive Visualizations</span>
+                </div>
+
+                <div class="metric">
+                    <strong>3</strong>
+                    <span>Dynamic Filters</span>
+                </div>
+
+                <div class="metric">
+                    <strong>5/5</strong>
+                    <span>Automated Tests Passed</span>
+                </div>
+
+            </div>
+
+            <!-- Source Code Links -->
+
+            <div class="project-links">
+
+                <h3>Project Source Code</h3>
+
+                <p>
+                    The reconstructed original application and the
+                    completed Software Design and Engineering enhancement
+                    are preserved as separate versions in GitHub.
+                </p>
+
+                <a href="https://github.com/tmgutier/CS-340-AnimalShelter/tree/refs/tags/cs340-baseline"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Original Reconstructed CS-340 Artifact
+                </a>
+
+                <br>
+
+                <a href="https://github.com/tmgutier/CS-340-AnimalShelter/tree/refs/tags/cs499-milestone-two"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Enhanced Milestone Two Source Code and Documentation
+                </a>
+
+                <p class="status">
+                    The application runs locally using Python, Dash,
+                    and MongoDB. The screenshots below demonstrate
+                    its functionality.
+                </p>
+
+            </div>
+
+            <!-- Artifact Description -->
+
+            <h3>Artifact Description</h3>
+
             <p>
-                Develop a rescue candidate scoring system that evaluates
-                animals using age and rescue-related criteria to identify
-                candidates for further evaluation.
+                For my Software Design and Engineering enhancement,
+                I selected my Animal Shelter Dashboard project originally
+                developed between June and August 2025 in CS-340:
+                Client/Server Development at Southern New Hampshire
+                University. The original application used Python,
+                MongoDB, and Dash to manage and display animal shelter
+                records and filter potential rescue candidates using
+                predefined breed and age requirements.
             </p>
 
-            <h3>Databases</h3>
-            <p><strong>Status:</strong> Planned</p>
             <p>
-                Improve database operations, data validation, and
-                reliability to support the expanded dashboard.
+                Because I no longer had access to the original course
+                environment or all the project files, I reconstructed
+                the application using my saved Jupyter Notebook, notes,
+                and screenshots. I intentionally kept the reconstructed
+                version close to its original functionality to demonstrate
+                how my skills have developed throughout the Computer
+                Science program.
             </p>
+
+            <p>
+                For this enhancement, I expanded the application to include
+                historical shelter outcome analysis while preserving the
+                original rescue-category filtering functionality.
+                The enhanced dashboard allows users to explore 10,000
+                historical shelter records from 2013 through 2018 using
+                interactive visualizations, filters, and a numerical
+                summary table.
+            </p>
+
+            <!-- Justification and Improvements -->
+
+            <h3>Justification for Inclusion and Enhancements</h3>
+
+            <p>
+                I selected the Animal Shelter Dashboard for my ePortfolio
+                because it combines several areas of computer science that
+                I enjoy working with, including programming, database
+                management, and data analysis. As someone pursuing a
+                career in data analysis, I wanted to demonstrate my
+                ability to evaluate an existing application, identify
+                its limitations, and improve how it organizes, analyzes,
+                and presents information.
+            </p>
+
+            <p>
+                The original dashboard was useful for retrieving shelter
+                records and filtering animals by rescue category, but it
+                did not provide a way to examine overall shelter outcomes
+                or identify patterns in the data. To address this
+                limitation, I developed a separate Shelter Outcome Analysis
+                section while retaining the original rescue functionality
+                in a Rescue Candidate Selection section.
+            </p>
+
+            <p>
+                The Shelter Outcome Analysis section allows users to
+                filter historical records by animal type, year, and
+                maximum age. I developed three interactive visualizations
+                to display the distribution of shelter outcomes, yearly
+                outcome trends, and comparisons by animal type.
+                I also added a summary table displaying the count and
+                percentage of records in each outcome category.
+                I wanted users to have access to both visual comparisons
+                and numerical results because charts make patterns easier
+                to recognize, while tables provide more precise information.
+            </p>
+
+            <p>
+                Another important improvement was reorganizing the
+                application into separate modules for data processing,
+                chart generation, and dashboard functionality.
+                This separation made the code easier to understand,
+                maintain, and test. I also implemented data cleaning
+                and validation to address missing information and
+                invalid age values, along with error handling for
+                database connection problems and filters that return
+                no matching records.
+            </p>
+
+            <h4>Key Improvements</h4>
+
+            <ul>
+                <li>
+                    Developed a two-section dashboard separating shelter
+                    outcome analysis from rescue candidate selection.
+                </li>
+                <li>
+                    Created reusable modules for data processing
+                    and chart generation.
+                </li>
+                <li>
+                    Implemented interactive filters for animal type,
+                    year, and maximum age.
+                </li>
+                <li>
+                    Developed three interactive visualizations and
+                    a numerical outcome summary table.
+                </li>
+                <li>
+                    Improved data cleaning, validation, and error handling.
+                </li>
+                <li>
+                    Developed and successfully executed five automated
+                    tests during this enhancement.
+                </li>
+            </ul>
+
+            <p>
+                Rather than simply adding features, I focused on creating
+                a more organized, reliable, and maintainable application
+                that allows users to explore historical shelter data
+                and interpret the results.
+            </p>
+
+            <!-- Visual Demonstration -->
+
+            <h3>Application Demonstration</h3>
+
+            <p>
+                The following screenshots demonstrate the reconstructed
+                original application and the improvements completed
+                during Milestone Two. Select any screenshot to view
+                it at full size.
+            </p>
+
+            <h4>Original Reconstructed Dashboard</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-original-dashboard.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-original-dashboard.png"
+                         alt="Original reconstructed CS-340 dashboard with rescue category dropdown and shelter records table"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 1. Original reconstructed CS-340 dashboard.</strong>
+                    The original application displayed individual animal
+                    records and provided basic rescue-category filtering.
+                    It did not include shelter outcome visualizations
+                    or numerical summaries.
+                </figcaption>
+            </figure>
+
+            <h4>Enhanced Dashboard and Outcome Distribution</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-outcomes-distribution.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-outcomes-distribution.png"
+                         alt="Enhanced dashboard displaying 10000 shelter records with three interactive filters and an outcome distribution donut chart"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 2. Enhanced Shelter Outcome Analysis dashboard.</strong>
+                    The redesigned application separates shelter outcome
+                    analysis from rescue candidate selection. The outcome
+                    distribution chart summarizes all 10,000 historical
+                    records, with adoption representing 42.4 percent.
+                    Less frequent outcomes are grouped for readability.
+                </figcaption>
+            </figure>
+
+            <h4>Yearly Shelter Outcome Trends</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-yearly-trends.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-yearly-trends.png"
+                         alt="Grouped bar chart comparing major shelter outcomes from 2013 through 2018"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 3. Major shelter outcomes by year.</strong>
+                    The grouped bar chart compares adoption, transfer,
+                    return-to-owner, and euthanasia outcomes across
+                    the years represented in the historical dataset.
+                </figcaption>
+            </figure>
+
+            <h4>Animal Type Comparison</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-animal-comparison.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-animal-comparison.png"
+                         alt="Bar chart showing 5589 dogs, 3784 cats, 585 other animals, 40 birds, and 2 livestock records"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 4. Shelter records by animal type.</strong>
+                    This visualization compares the number of historical
+                    records for each animal type. Dogs and cats account
+                    for the majority of the dataset.
+                </figcaption>
+            </figure>
+
+            <h4>Numerical Outcome Summary</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-outcome-summary.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-outcome-summary.png"
+                         alt="Summary table showing shelter outcome counts and percentages for all 10000 records"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 5. Shelter outcome summary table.</strong>
+                    The table complements the visualizations by providing
+                    precise record counts and percentages for the major
+                    outcome categories and grouped remaining outcomes.
+                </figcaption>
+            </figure>
+
+            <h4>Interactive Filtering</h4>
+
+            <figure>
+                <a href="images/Software-design/Milestone-two-filtered-outcome.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/Milestone-two-filtered-outcome.png"
+                         alt="Dashboard filtered to dogs in 2017 with a maximum age of 104 weeks, displaying 581 records"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 6. Combined interactive filters.</strong>
+                    Selecting Dog, 2017, and a maximum age of 104 weeks
+                    reduces the dataset from 10,000 to 581 matching records.
+                    The outcome distribution updates automatically,
+                    showing an adoption percentage of 57.5 percent.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-filtered-summary.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-filtered-summary.png"
+                         alt="Filtered summary table showing 334 adoptions, 129 transfers, 107 returns to owner, 3 euthanasia outcomes, and 8 other outcomes"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 7. Filtered shelter outcome summary.</strong>
+                    The numerical summary updates to reflect the same
+                    581 records, demonstrating consistency between
+                    the interactive visualizations and summary calculations.
+                </figcaption>
+            </figure>
+
+            <h4>Rescue Candidate Selection</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-rescue-selection.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-rescue-selection.png"
+                         alt="Milestone Two rescue candidate selection tab displaying 322 historical Water Rescue matches"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 8. Preserved rescue-category functionality.</strong>
+                    The Water Rescue filter identifies 322 historical
+                    records matching the original preliminary breed
+                    and age criteria. This demonstrates that the new
+                    dashboard structure preserves the original rescue
+                    filtering functionality. These records do not
+                    establish current availability or actual suitability
+                    for rescue work.
+                </figcaption>
+            </figure>
+
+            <!-- Course Outcomes -->
+
+            <h3>Course Outcome Alignment</h3>
+
+            <p>
+                In my original enhancement plan, I identified Course
+                Outcomes One, Two, and Four as the primary outcomes
+                for my Software Design and Engineering enhancement.
+                The completed improvements demonstrate progress toward
+                all three outcomes, and my original course outcome
+                coverage plan remains unchanged.
+            </p>
+
+            <h4>
+                Course Outcome One: Collaboration and Organizational
+                Decision-Making
+            </h4>
+
+            <p>
+                I addressed this outcome by developing a dashboard
+                that presents historical shelter information in a format
+                that can support discussions and decision-making among
+                different stakeholders. Instead of reviewing thousands
+                of individual animal records, users can compare adoption,
+                transfer, return-to-owner, and euthanasia outcomes across
+                different years, animal types, and age ranges.
+            </p>
+
+            <p>
+                The interactive filters allow users to explore questions
+                relevant to their individual responsibilities, while
+                the charts and summary table provide a common set of
+                results that can support collaborative discussions.
+                Although the application uses historical data and was
+                developed as an individual academic project, its design
+                demonstrates how organizing information into meaningful
+                comparisons can support communication and decision-making
+                among diverse audiences.
+            </p>
+
+            <h4>Course Outcome Two: Professional Communication</h4>
+
+            <p>
+                I addressed this outcome through the design, presentation,
+                and documentation of the application. I wanted the
+                dashboard to be understandable without requiring users
+                to examine the underlying code or database.
+                I used consistent outcome categories, clear chart labels,
+                interactive visualizations, and numerical summaries
+                to communicate information in different formats.
+            </p>
+
+            <p>
+                The accompanying project documentation and enhancement
+                narrative also demonstrate my ability to explain technical
+                decisions, application functionality, and development
+                results to both technical and nontechnical audiences.
+            </p>
+
+            <h4>
+                Course Outcome Four: Computing Techniques, Skills, and Tools
+            </h4>
+
+            <p>
+                I addressed this outcome by applying Python, MongoDB,
+                pandas, Dash, Plotly, and pytest to develop a computing
+                solution that supports data analysis. Separating data
+                processing, chart generation, and dashboard functionality
+                allowed me to create a more organized and maintainable
+                application.
+            </p>
+
+            <p>
+                I also implemented data validation, error handling,
+                and automated testing to improve reliability.
+                These improvements demonstrate my ability to select
+                and combine appropriate computing tools and techniques
+                to transform historical records into useful and
+                accessible information.
+            </p>
+
+            <!-- Reflection -->
+
+            <h3>Reflection on the Enhancement Process</h3>
+
+            <p>
+                Enhancing my Animal Shelter Dashboard helped me
+                understand the importance of planning how an application
+                is organized before adding new features.
+                When I originally developed the project in CS-340,
+                my main focus was getting the database connection,
+                rescue filters, and dashboard table to work correctly.
+                During this enhancement, I had to consider how the
+                different components worked together and how I could
+                make the application easier to maintain, test, and expand.
+            </p>
+
+            <p>
+                One challenge was ensuring that the information displayed
+                in the charts and summary table remained accurate when
+                users changed the filters. I verified that the filtered
+                records matched the selected animal type, year, and age
+                requirements and that the outcome counts and percentages
+                were calculated correctly.
+            </p>
+
+            <p>
+                I also encountered an issue when adding the summary
+                table because the Dash callback expected a different
+                number of outputs than the function returned.
+                Troubleshooting and correcting this issue helped me
+                better understand how callbacks connect user interactions
+                to the information displayed throughout the dashboard.
+            </p>
+
+            <p>
+                Another important lesson was the need to test more
+                than the application's basic functionality.
+                I developed automated tests to verify filtering,
+                outcome calculations, and error handling.
+                All five tests passed during this enhancement, but
+                I also manually tested the dashboard to ensure the
+                charts and tables updated correctly.
+                This reinforced something I have learned throughout
+                my computer science coursework: getting code to run
+                does not necessarily mean the results are accurate.
+            </p>
+
+            <!-- Automated Testing Evidence -->
+
+            <h4>Automated Testing Results</h4>
+
+            <figure>
+                <a href="images/Software-design/milestone-two-tests.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/Software-design/milestone-two-tests.png"
+                         alt="Pytest results showing all five Milestone Two automated tests passed with one dependency warning"
+                         loading="lazy">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 9. Milestone Two automated testing results.</strong>
+                    All five automated tests passed during verification
+                    of the preserved Milestone Two application.
+                    The tests covered combined filters, database connection
+                    errors, missing required columns, outcome summary
+                    calculations, and chart behavior when major outcomes
+                    are absent. The test run produced one dependency
+                    deprecation warning and no failed tests.
+                </figcaption>
+            </figure>
+
+            <p>
+                Overall, this enhancement helped me become more confident
+                in evaluating an existing application and determining
+                where improvements would make the biggest difference.
+                I learned to consider code organization, data quality,
+                testing, maintainability, and how information is presented
+                to users rather than focusing only on adding functionality.
+            </p>
+
+            <p>
+                These are skills I want to continue developing as
+                I transition into a career in data analysis, where
+                the information I present needs to be accurate,
+                understandable, and useful for answering questions
+                and supporting decisions.
+            </p>
+
+            <!-- Technologies and Technical Skills -->
+
+            <h3>Technologies and Skills Demonstrated</h3>
+
+            <h4>Technologies</h4>
+
+            <div class="skills">
+                <span>Python</span>
+                <span>MongoDB</span>
+                <span>pandas</span>
+                <span>Dash</span>
+                <span>Plotly</span>
+                <span>pytest</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+
+            <h4>Technical Skills</h4>
+
+            <ul>
+                <li>Software design and modular architecture</li>
+                <li>Data cleaning and preprocessing</li>
+                <li>Interactive dashboard development</li>
+                <li>Data visualization</li>
+                <li>Database connectivity</li>
+                <li>Data filtering and aggregation</li>
+                <li>Automated and manual testing</li>
+                <li>Error handling and troubleshooting</li>
+                <li>Technical documentation</li>
+                <li>Version control</li>
+            </ul>
+
+            <!-- AI Assistance Acknowledgment -->
+
+            <h3>AI Assistance Acknowledgment</h3>
+
+            <p>
+                I used OpenAI's ChatGPT (2026) to assist with
+                troubleshooting Python code, developing and reviewing
+                automated tests, organizing project documentation,
+                refining my enhancement narrative, and preparing
+                the HTML presentation of this artifact.
+                I reviewed the suggested code, executed the application
+                and tests in my local development environment,
+                verified the results, and made the final decisions
+                regarding the design and functionality of my enhancement.
+            </p>
+
+            <p>
+                <strong>Reference:</strong>
+                OpenAI. (2026). <em>ChatGPT</em> [Large language model].
+                <a href="https://chatgpt.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    https://chatgpt.com/
+                </a>
+            </p>
+
         </section>
+
+        <!-- Enhancement Two: Algorithms and Data Structures -->
+
+        <section id="algorithms">
+
+            <h2>Algorithms and Data Structures</h2>
+
+            <p class="subtitle">
+                Enhancement Two | CS-499 Computer Science Capstone
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                Completed and submitted; ePortfolio publication pending.
+            </p>
+
+            <p>
+                Developed a rescue candidate evaluation system that
+                uses breed compatibility, age classification, scoring,
+                and ranking to identify historical candidates for
+                further evaluation.
+            </p>
+
+            <p>
+                The enhancement narrative, source code, testing results,
+                and application demonstrations will be added to this
+                section as the ePortfolio progresses.
+            </p>
+
+        </section>
+
+        <!-- Enhancement Three: Databases -->
+
+        <section id="databases">
+
+            <h2>Databases</h2>
+
+            <p class="subtitle">
+                Enhancement Three | CS-499 Computer Science Capstone
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                Completed and submitted; ePortfolio publication pending.
+            </p>
+
+            <p>
+                Enhanced database operations through MongoDB aggregation,
+                query optimization, indexing, data validation,
+                security safeguards, and automated testing to support
+                the reliability of the expanded dashboard.
+            </p>
+
+            <p>
+                The enhancement narrative, source code, database
+                performance comparisons, security documentation,
+                and testing results will be added to this section
+                as the ePortfolio progresses.
+            </p>
+
+        </section>
+
     </main>
+
+    <footer>
+        <p>SNHU Computer Science ePortfolio | CS 499</p>
+    </footer>
+
+</body>
+</html>
 
     <footer>
         <p>SNHU Computer Science ePortfolio | CS 499</p>

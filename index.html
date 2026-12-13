@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -203,7 +202,9 @@
         .analysis-svg { display: block; width: 100%; height: auto; font-family: Arial, sans-serif; }
         #algorithms figure:has(.analysis-svg) { overflow-x: auto; }
         @media (max-width: 600px) { .analysis-svg { min-width: 540px; } }
-    </style>
+    
+.db-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.db-step{border:1px solid #c9d6e4;background:#eaf0f6;padding:12px;border-radius:6px;text-align:center}.db-arrow{text-align:center;color:#596579}.db-bar-label{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:.95rem}.db-track{height:16px;background:#e0e5eb;border-radius:4px;overflow:hidden}.db-track>div{height:100%;background:#17365d}.db-test{background:#70a5d8;height:24px}
+</style>
 </head>
 
 <body>
@@ -250,7 +251,7 @@
 
             <p>
                 For my capstone, I selected an Animal Shelter application
-                originally developed in CS 340. I am enhancing this project
+                originally developed in CS 340. I enhanced this project
                 to demonstrate my skills in software engineering,
                 algorithms and data structures, and databases.
                 The application uses historical shelter data to analyze
@@ -262,8 +263,7 @@
                 The enhancements build on the original application
                 by improving data processing, adding interactive
                 visualizations, and developing a rescue candidate
-                scoring system. Project documentation and enhancement
-                results will be added as the capstone progresses.
+                scoring system. Project documentation and enhancement results are presented below.
             </p>
         </section>
 
@@ -995,34 +995,108 @@
 
         <!-- Enhancement Three: Databases -->
 
-        <section id="databases">
-
-            <h2>Databases</h2>
-
-            <p class="subtitle">
-                Enhancement Three | CS-499 Computer Science Capstone
-            </p>
-
-            <p>
-                <strong>Status:</strong>
-                Completed and submitted; ePortfolio publication pending.
-            </p>
-
-            <p>
-                Enhanced database operations through MongoDB aggregation,
-                query optimization, indexing, data validation,
-                security safeguards, and automated testing to support
-                the reliability of the expanded dashboard.
-            </p>
-
-            <p>
-                The enhancement narrative, source code, database
-                performance comparisons, security documentation,
-                and testing results will be added to this section
-                as the ePortfolio progresses.
-            </p>
-
-        </section>
+        <section id="databases"><h2>Databases</h2><h3>Animal Shelter Analytics and Rescue Candidate Evaluation</h3><p class="subtitle">Enhancement Three | CS-499 Computer Science Capstone</p>
+<div class="project-metrics"><div class="metric"><strong>10,000</strong><span>Historical records</span></div><div class="metric"><strong>94.19%</strong><span>Fewer documents examined: combined query</span></div><div class="metric"><strong>99.97%</strong><span>Validation pass rate</span></div><div class="metric"><strong>437</strong><span>Passing automated tests</span></div><div class="metric"><strong>243</strong><span>Passing security tests (subset)</span></div><div class="metric"><strong>7/7</strong><span>Verified benchmark counts</span></div></div>
+<div class="project-links"><h3>Project Source Code</h3><a href="https://github.com/tmgutier/CS-340-AnimalShelter/tree/refs/tags/cs340-baseline" target="_blank" rel="noopener noreferrer">Original reconstructed artifact</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/tree/refs/tags/cs499-milestone-two" target="_blank" rel="noopener noreferrer">Software Design enhancement</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/tree/refs/tags/cs499-milestone-three" target="_blank" rel="noopener noreferrer">Algorithms enhancement</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/tree/refs/tags/cs499-milestone-four" target="_blank" rel="noopener noreferrer">Database enhancement and documentation</a><p class="status">The application runs locally using Python, Dash and MongoDB. Screenshots demonstrate its functionality.</p></div>
+<h3>Artifact Description</h3>
+<p>The artifact I selected for my database enhancement is the Animal Shelter Dashboard originally developed in CS-340: Client/Server Development, which I completed between June and August 2025 at Southern New Hampshire University. The original application used Python, MongoDB, and Dash to retrieve historical animal shelter records and identify potential rescue candidates based on breed and age. I reconstructed the original application using my saved Jupyter Notebook, screenshots, and course documentation to establish a baseline for my capstone enhancements.</p>
+<p>During my first enhancement, I expanded the application to include shelter outcome analysis, interactive visualizations, and improved software organization. My second enhancement introduced breed normalization, candidate scoring, and ranking algorithms to improve rescue candidate evaluation.</p>
+<p>For my third enhancement, I focused on improving how the application retrieves, processes, validates, and protects its data. Using 10,000 historical animal shelter records, I implemented MongoDB aggregation pipelines, evaluated database indexes, developed data validation procedures, and strengthened the security of database operations. These improvements allowed me to move much of the shelter outcome analysis from Python to MongoDB while maintaining accurate results and supporting the functionality developed during my previous enhancements.</p>
+<h3>Justification for Inclusion</h3>
+<p>I selected this artifact for my database enhancement because database management is an important part of my career goal of becoming a data analyst. While my previous enhancements focused on organizing data, developing visualizations, and implementing algorithms, this enhancement gave me the opportunity to improve how data is retrieved and processed directly within the database.</p>
+<p>I wanted to develop skills beyond basic database retrieval and better understand how database design decisions affect application performance, data accuracy, and reliability. Implementing aggregation pipelines and evaluating different index configurations allowed me to make decisions based on measurable results rather than assuming that every optimization would improve performance. Developing validation procedures and security safeguards also reinforced the importance of protecting the integrity of the data used in an analysis.</p>
+<p>This artifact demonstrates my ability to work with MongoDB beyond basic CRUD operations, evaluate database performance, identify data quality issues, implement safeguards, and verify that technical improvements maintain accurate results. These skills are directly relevant to data cleaning, database management, dashboard development, and supporting informed decision-making.</p>
+<h3>Key Improvements</h3>
+<div class="table-scroll"><table class="analysis-table"><thead><tr><th scope="col">Improvement</th><th scope="col">Implementation and impact</th></tr></thead><tbody><tr><td>Database-side processing</td><td>Moved shelter outcome filtering and aggregation into MongoDB.</td></tr><tr><td>Query optimization</td><td>Evaluated seven queries across three index configurations; reduced combined-query documents examined by 94.19%.</td></tr><tr><td>Expanded analytics</td><td>Added database-driven age group analysis.</td></tr><tr><td>Data quality</td><td>Identified four issues across three records while preserving source data.</td></tr><tr><td>Security</td><td>External configuration, validation, restricted write queries and explicit bulk confirmation.</td></tr><tr><td>Automated testing</td><td>437 passing tests, including 243 security tests.</td></tr><tr><td>Documentation</td><td>Recorded benchmark methodology, trade-offs, safeguards and limitations.</td></tr></tbody></table></div>
+<p>Throughout the enhancement, I prioritized accurate and reliable results rather than performance improvements alone.</p>
+<h3>Database Architecture and Aggregation</h3>
+<p>Before this enhancement, the application retrieved historical shelter records from MongoDB and relied primarily on Python and pandas to filter, organize, and summarize the data for visualization. Although this approach worked with the existing dataset, I recognized that retrieving individual records for analytical operations could become less efficient as the volume of data increased.</p>
+<p>I developed a dedicated database module, shelter_database.py, to move shelter outcome filtering and aggregation directly into MongoDB. Using aggregation pipelines, I implemented database-side processing for outcome counts and percentages, yearly outcome trends, animal type comparisons, and age group distributions. I also developed reusable filtering functions to support consistent query construction across these operations.</p>
+<p>For the unfiltered outcome distribution chart, the aggregation operation returns five summarized outcome categories instead of 10,000 individual records, a 99.95% reduction in rows returned for this specific operation. The initial dataset load remains in place for rescue scoring and filter options.</p>
+<figure><div class="db-grid"><div><h4>Before</h4><div class="db-step">MongoDB historical records</div><div class="db-arrow">↓</div><div class="db-step">10,000 individual records</div><div class="db-arrow">↓</div><div class="db-step">Python / pandas filtering and aggregation</div><div class="db-arrow">↓</div><div class="db-step">Dash visualization</div></div><div><h4>After</h4><div class="db-step">MongoDB historical records</div><div class="db-arrow">↓</div><div class="db-step">MongoDB filtering and aggregation</div><div class="db-arrow">↓</div><div class="db-step">5 summarized outcome rows</div><div class="db-arrow">↓</div><div class="db-step">Python / Dash visualization</div></div></div><figcaption>Conceptual comparison of the unfiltered outcome summary operation; not a whole-application data transfer measurement.</figcaption></figure>
+<p>I maintained a separation between database operations, visualization functions, and the dashboard interface. This organization makes the application easier to maintain, test, and extend as analytical requirements change.</p>
+<figure><a href="images/Databases/milestone-four-database-aggregation.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-database-aggregation.png" alt="Database aggregation: five outcome rows summarize 10,000 records. Percentages are independently rounded." loading="lazy"></a><figcaption>Database aggregation: five outcome rows summarize 10,000 records. Percentages are independently rounded.</figcaption></figure>
+<figure><a href="images/Databases/milestone-four-outcome-dashboard.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-outcome-dashboard.png" alt="Unfiltered shelter outcome dashboard: 10,000 historical records." loading="lazy"></a><figcaption>Unfiltered shelter outcome dashboard: 10,000 historical records.</figcaption></figure>
+<figure><a href="images/Databases/milestone-four-age-distribution.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-age-distribution.png" alt="Database-driven age distribution, including unknown or invalid ages." loading="lazy"></a><figcaption>Database-driven age distribution, including unknown or invalid ages.</figcaption></figure>
+<h3>Query Performance and Indexing</h3>
+<p>To evaluate database filtering, I developed benchmark_database.py using seven representative queries. Each query was executed 20 times following an initial warm-up execution. I collected average and median execution times, record counts, documents examined, index keys examined, and MongoDB execution plans.</p>
+<p>I initially evaluated three single-field indexes and one compound index. Although several queries improved, indexing did not consistently produce faster results. The animal type and maximum age query increased from 12.0793 to 23.7888 milliseconds. Examining the execution plan and index structure showed that the year field was positioned between animal type and age even though this query did not restrict year.</p>
+<p>I implemented an additional compound index containing only animal type and age. MongoDB selected this index, reducing keys examined from 5,570 to 2,646. Average execution time decreased to 5.7766 milliseconds, a 52.2% reduction from baseline.</p>
+<figure><h4>Dog and maximum age: average execution time</h4>
+<div class="db-bar-label"><span>Baseline</span><strong>12.0793 ms</strong></div><div class="db-track"><div style="width:48.3172%"></div></div>
+<div class="db-bar-label"><span>Initial indexes</span><strong>23.7888 ms</strong></div><div class="db-track"><div style="width:95.1552%"></div></div>
+<div class="db-bar-label"><span>Refined indexes</span><strong>5.7766 ms</strong></div><div class="db-track"><div style="width:23.1064%"></div></div>
+<div class="db-bar-label"><span>Final verification</span><strong>6.2304 ms</strong></div><div class="db-track"><div style="width:24.9216%"></div></div>
+</figure>
+<p>For dogs from 2017 aged 104 weeks or younger, documents examined decreased from 10,000 to 581 (94.19%), and average execution time decreased from 9.9640 to 3.9360 milliseconds while maintaining the correct record count.</p>
+<figure><h4>Combined filter: documents examined</h4>
+<div class="db-bar-label"><span>Baseline</span><strong>10,000</strong></div><div class="db-track"><div style="width:100.0000%"></div></div>
+<div class="db-bar-label"><span>Final indexes</span><strong>581</strong></div><div class="db-track"><div style="width:5.8100%"></div></div>
+<div class="db-bar-label"><span>Final verification</span><strong>581</strong></div><div class="db-track"><div style="width:5.8100%"></div></div>
+</figure>
+<div class="table-scroll"><table class="analysis-table"><thead><tr><th scope="col">Query</th><th scope="col">Baseline (ms)</th><th scope="col">Initial (ms)</th><th scope="col">Final (ms)</th><th scope="col">Dec. 13 verification (ms)</th></tr></thead><tbody><tr><td>All records</td><td>4.4730</td><td>4.5701</td><td>9.0593</td><td>5.3599</td></tr><tr><td>Dog</td><td>5.7940</td><td>2.3454</td><td>8.4729</td><td>3.1577</td></tr><tr><td>2017</td><td>6.5184</td><td>1.6056</td><td>3.2911</td><td>2.1834</td></tr><tr><td>Maximum age 104</td><td>17.3424</td><td>9.7602</td><td>14.8584</td><td>12.5956</td></tr><tr><td>Dog + age</td><td>12.0793</td><td>23.7888</td><td>5.7766</td><td>6.2304</td></tr><tr><td>Combined</td><td>9.9640</td><td>4.3628</td><td>3.9360</td><td>6.5873</td></tr><tr><td>No matches</td><td>6.8834</td><td>1.2006</td><td>0.9237</td><td>1.7012</td></tr></tbody></table></div>
+<p>The original benchmark was conducted November 29, 2026. On December 13, I repeated the benchmark with the final indexes, reproducing all seven expected counts and document and key examination statistics. I did not repeat the unindexed baseline. Execution times varied between sessions. Index storage and write maintenance costs were not measured; the benchmark covers local filtering and counting, not complete dashboard rendering or larger datasets.</p>
+<figure><a href="images/Databases/milestone-four-benchmark-verification.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-benchmark-verification.png" alt="Final benchmark verification: all seven expected counts and execution statistics reproduced." loading="lazy"></a><figcaption>Final benchmark verification: all seven expected counts and execution statistics reproduced.</figcaption></figure>
+<figure><a href="images/Databases/milestone-four-filtered-dashboard.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-filtered-dashboard.png" alt="Combined dashboard filters: Dog, 2017, maximum age 104 weeks; 581 matching records." loading="lazy"></a><figcaption>Combined dashboard filters: Dog, 2017, maximum age 104 weeks; 581 matching records.</figcaption></figure>
+<p><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/DATABASE_BENCHMARK.md" target="_blank" rel="noopener noreferrer">Full benchmark methodology and results</a></p>
+<h3>Data Validation and Integrity</h3>
+<p>Accurate analysis depends on the quality of the underlying data. I developed shelter_validation.py to identify missing, invalid, and inconsistent information and prevent invalid records from being introduced through application database operations. The procedures evaluate required fields, data types, categories, ages, date formats, and chronological consistency. A reusable report identifies records requiring investigation.</p>
+<p>Of 10,000 historical records, 9,997 passed all implemented checks (99.97%). Three records contained four issues. Rather than automatically correcting or deleting these records, I preserved the historical dataset and documented the inconsistencies. Without original source documentation, changing these values would require unsupported assumptions.</p>
+<div class="table-scroll"><table class="analysis-table"><thead><tr><th scope="col">Animal ID</th><th scope="col">Issue</th><th scope="col">Resolution</th></tr></thead><tbody><tr><td>A686025</td><td>Missing outcome</td><td>Documented and preserved</td></tr><tr><td>A744013</td><td>Missing outcome</td><td>Documented and preserved</td></tr><tr><td>A749253</td><td>Negative age</td><td>Documented and preserved</td></tr><tr><td>A749253</td><td>Birth date after outcome</td><td>Documented and preserved</td></tr></tbody></table></div>
+<figure><h4>Identified validation issues</h4>
+<div class="db-bar-label"><span>Missing outcome</span><strong>2</strong></div><div class="db-track"><div style="width:100.0000%"></div></div>
+<div class="db-bar-label"><span>Negative age</span><strong>1</strong></div><div class="db-track"><div style="width:50.0000%"></div></div>
+<div class="db-bar-label"><span>Date inconsistency</span><strong>1</strong></div><div class="db-track"><div style="width:50.0000%"></div></div>
+</figure>
+<p>I integrated validation into creation and update operations. This separates assessment of historical data from prevention of future issues. The validation pass rate measures compliance with implemented rules, not guaranteed factual accuracy.</p>
+<figure><a href="images/Databases/milestone-four-data-validation.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-data-validation.png" alt="Data quality report: 9,997 passing records, three failing records and four issues." loading="lazy"></a><figcaption>Data quality report: 9,997 passing records, three failing records and four issues.</figcaption></figure>
+<h3>Security Safeguards</h3>
+<p>The original CRUD module provided basic create, read, update, and delete functionality but offered limited input validation and safeguards against unintended modifications. I implemented external configuration, excluded private configuration files from version control, and added configuration validation.</p>
+<p>I strengthened database operations by validating inputs, restricting permitted fields and values in write queries, and evaluating proposed changes before updates. Bulk updates and deletions require explicit confirmation. These safeguards help reduce unintended modifications and invalid data entry.</p>
+<p>I developed 243 automated security tests and used temporary collections in a separate test database for modification tests.</p>
+<figure><h4>Security testing coverage</h4>
+<div class="db-bar-label"><span>Optional field validation</span><strong>66</strong></div><div class="db-track"><div style="width:100.0000%"></div></div>
+<div class="db-bar-label"><span>Dashboard filter validation</span><strong>57</strong></div><div class="db-track"><div style="width:86.3636%"></div></div>
+<div class="db-bar-label"><span>Write query validation</span><strong>45</strong></div><div class="db-track"><div style="width:68.1818%"></div></div>
+<div class="db-bar-label"><span>Secure updates</span><strong>28</strong></div><div class="db-track"><div style="width:42.4242%"></div></div>
+<div class="db-bar-label"><span>Secure creation</span><strong>19</strong></div><div class="db-track"><div style="width:28.7879%"></div></div>
+<div class="db-bar-label"><span>Secure deletions</span><strong>17</strong></div><div class="db-track"><div style="width:25.7576%"></div></div>
+<div class="db-bar-label"><span>External configuration</span><strong>10</strong></div><div class="db-track"><div style="width:15.1515%"></div></div>
+<div class="db-bar-label"><span>Test isolation</span><strong>1</strong></div><div class="db-track"><div style="width:1.5152%"></div></div>
+</figure>
+<figure><a href="images/Databases/milestone-four-security-tests.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-security-tests.png" alt="All 243 security tests passed during final verification." loading="lazy"></a><figcaption>All 243 security tests passed during final verification.</figcaption></figure>
+<p>These are application-level safeguards, not production-level security. Database authentication, role-based access controls, database-level schema validation, and protections for concurrent operations remain future considerations. Bulk confirmation is not authorization, and direct database access can bypass application validation.</p>
+<p><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/DATABASE_SECURITY.md" target="_blank" rel="noopener noreferrer">Security documentation and limitations</a></p>
+<h3>Testing and Visual Evidence</h3>
+<p>Throughout the enhancement, I used automated testing, independent data comparisons, performance benchmarks, and visual inspection to verify accuracy and reliability. Python and pandas provided independent comparisons of MongoDB results, including outcome counts, animal types, yearly records, age groups, and filter combinations.</p>
+<p>During final verification, all 437 automated tests passed, including 243 security tests. The historical database retained its original 10,000 records. Visual inspection confirmed the charts, numerical summaries and filtered results, including the 581-record combined filter. The final verification reproduced the original data quality findings and execution statistics.</p>
+<figure><div class="db-track db-test"><div style="width:55.6064%"></div></div><figcaption>243 security tests (55.6%) and 194 other automated tests (44.4%); 437 total.</figcaption></figure>
+<figure><a href="images/Databases/milestone-four-all-tests.png" target="_blank" rel="noopener noreferrer"><img src="images/Databases/milestone-four-all-tests.png" alt="Final cumulative test suite: 437 passed, three Dash-related deprecation warnings, no failures." loading="lazy"></a><figcaption>Final cumulative test suite: 437 passed, three Dash-related deprecation warnings, no failures.</figcaption></figure>
+<p>A database query may execute successfully without returning intended information, just as an appealing dashboard may present inaccurate results. Combining independent calculations, automated testing and visual verification established greater confidence in the application and its analytical results.</p>
+<h3>Professional Competencies and Course Outcome Alignment</h3>
+<h4>Outcome Four — Technical Skills, Tools, and Innovative Solutions (Met)</h4>
+<p>I used MongoDB aggregation pipelines, PyMongo, compound indexes, execution plans, Python, pandas, and pytest to improve data processing. Benchmarking guided index refinement, and reusable validation and database modules improved functionality and maintainability.</p>
+<h4>Outcome Five — Security Mindset and Data Protection (Met)</h4>
+<p>I evaluated vulnerabilities and implemented external configuration, input validation, restricted write queries, proposed-update validation, and explicit bulk confirmation. I developed 243 security tests, isolated modification testing, and documented production security limitations.</p>
+<h4>Outcome Three — Computing Solutions and Technical Trade-Offs (Supported)</h4>
+<p>I evaluated alternative index configurations using measurable results, query patterns, execution plans, processing efficiency, and potential index maintenance costs.</p>
+<h4>Outcome Two — Professional Communication (Supported)</h4>
+<p>I documented benchmark methodology, presented performance comparisons, developed data quality reports, and explained safeguards and limitations for technical and nontechnical audiences.</p>
+<h3>Reflection and Lessons Learned</h3>
+<p>One of the most valuable lessons I learned during this enhancement was how much work occurs behind a dashboard before information can be presented accurately and reliably. Because I had already developed the dashboard structure and visualizations during my previous enhancements, integrating the new database functionality was relatively straightforward. However, I underestimated the amount of testing and verification required to ensure that moving analytical operations into MongoDB would maintain accurate results.</p>
+<p>The database indexing process was particularly interesting because the results challenged my initial expectations. I expected the initial indexes to improve query performance, but some queries became slower. Investigating execution plans helped me understand how the order of fields within a compound index affects different query patterns. Developing an additional compound index and measuring its effectiveness taught me the importance of understanding how data is accessed before making optimization decisions.</p>
+<p>Another important lesson involved data quality. Identifying inconsistencies reinforced that successfully retrieving data does not mean it is ready for analysis. I had to consider appropriate validation rules and how to handle incomplete records without compromising the original dataset. Security testing also required more attention than anticipated. I learned to consider unexpected inputs and improperly constructed queries, using isolated test collections to protect historical records.</p>
+<p>My instructor’s feedback recognized my database expertise and improvements to application quality and functionality. I received full credit for this milestone, and no specific revisions were requested. In preparing my professional ePortfolio, I focused on verifying functionality, strengthening documentation, and presenting measurable evidence.</p>
+<p>As I prepare to transition into data analysis, this project has broadened my perspective beyond organizing data and developing visualizations. I now have a greater appreciation for the architecture, validation, security, and performance evaluations that support reliable results. I particularly enjoyed investigating unexpected benchmark results and using evidence to improve the application. This is the type of analytical problem-solving I look forward to applying professionally.</p>
+<h3>Technical Skills and Technologies</h3>
+<div class="table-scroll"><table class="analysis-table"><thead><tr><th scope="col">Technology</th><th scope="col">Practical application</th></tr></thead><tbody><tr><td>Python</td><td>Reusable database functions, validation, benchmarks and tests</td></tr><tr><td>MongoDB</td><td>Aggregation, filtering, indexes and execution plans</td></tr><tr><td>PyMongo</td><td>Database integration and write safeguards</td></tr><tr><td>pandas</td><td>Independent verification and data consistency</td></tr><tr><td>Dash and Plotly</td><td>Interactive database-driven visualizations</td></tr><tr><td>pytest</td><td>Functionality, regression, validation and security tests</td></tr><tr><td>Git and GitHub</td><td>Version control, milestone preservation and documentation</td></tr><tr><td>Visual Studio Code</td><td>Development, debugging and testing</td></tr></tbody></table></div>
+<div class="project-links"><h4>Technical documentation and source code</h4><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/shelter_database.py" target="_blank" rel="noopener noreferrer">shelter_database.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/shelter_validation.py" target="_blank" rel="noopener noreferrer">shelter_validation.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/benchmark_database.py" target="_blank" rel="noopener noreferrer">benchmark_database.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/AAC.py" target="_blank" rel="noopener noreferrer">AAC.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/test_shelter_database.py" target="_blank" rel="noopener noreferrer">test_shelter_database.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/test_shelter_validation.py" target="_blank" rel="noopener noreferrer">test_shelter_validation.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/test_shelter_security.py" target="_blank" rel="noopener noreferrer">test_shelter_security.py</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/DATABASE_BENCHMARK.md" target="_blank" rel="noopener noreferrer">DATABASE_BENCHMARK.md</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/DATABASE_SECURITY.md" target="_blank" rel="noopener noreferrer">DATABASE_SECURITY.md</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/.env.example" target="_blank" rel="noopener noreferrer">.env.example</a><br><a href="https://github.com/tmgutier/CS-340-AnimalShelter/blob/cs499-milestone-four/.gitignore" target="_blank" rel="noopener noreferrer">.gitignore</a></div>
+<p>These competencies span database retrieval, validation, processing, visualization, and verification, providing a foundation for reliable analytical solutions that support organizational decisions.</p>
+<h3>AI Acknowledgment</h3>
+<p>Throughout this enhancement, I used ChatGPT (OpenAI, 2026) as a supplementary development and learning resource. I used it to assist with developing MongoDB aggregation pipelines, troubleshooting code, exploring indexing strategies, developing validation procedures and security safeguards, and expanding automated test coverage. I also used it to assist with interpreting benchmark results, organizing technical documentation, refining my narrative, and presenting project accomplishments within my ePortfolio.</p>
+<p>I reviewed the suggested code, implemented and tested the enhancements within my local development environment, and evaluated the results before determining whether recommendations were appropriate. I verified database query results, reviewed execution plans, investigated performance inconsistencies, and confirmed that testing did not modify the historical dataset.</p>
+<p>The final implementation decisions were based on my project requirements, understanding of the application, and verified results. Using AI as a supplementary resource supported my learning while reinforcing critical thinking, independent verification, and accountability.</p>
+<p><strong>Reference:</strong> OpenAI. (2026). <em>ChatGPT</em> [Large language model]. <a href="https://chatgpt.com/">https://chatgpt.com/</a></p></section>
 
     </main>
 
